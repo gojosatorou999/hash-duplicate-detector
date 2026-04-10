@@ -2,7 +2,7 @@
 
 A backend system for detecting duplicate files by generating SHA-256 hashes and storing them in an SQLite database. 
 
-## Features
+------>> Features
 - **Hash Generation**: Computes a unique SHA-256 hash for every file uploaded.
 - **Duplicate Detection**: Instantly compares hashes against the database to find identical file contents.
 - **RESTful API**: Simple endpoints for file uploads, checks, and history.
